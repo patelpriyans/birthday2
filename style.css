@@ -1,0 +1,69 @@
+:root{--plum:#4b2e58;--rose:#c93f76;--pink:#ffd6e5;--lav:#ddd0f7;--cream:#fff8ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 1rem/1.8 Poppins,sans-serif;color:var(--plum);background:linear-gradient(165deg,var(--cream),var(--pink) 30%,var(--lav) 55%,var(--cream) 75%,var(--pink));overflow-x:hidden}
+h1,h2{font-family:'Playfair Display',serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,4.4rem)}
+h2{font-size:clamp(1.7rem,4.5vw,2.8rem);margin-bottom:.6rem}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:center;flex-wrap:wrap;background:#fff8eee6;backdrop-filter:blur(8px)}
+nav a{color:inherit;text-decoration:none;padding:.6rem .8rem;font-weight:400;font-size:.9rem}
+nav a:hover{color:var(--rose)}
+header{min-height:92vh;min-height:92svh;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;max-width:1150px;margin:auto;padding:3rem 1.5rem}
+header p{margin:1.2rem 0 2rem;max-width:34rem}
+.hero-photo{justify-self:center;background:#fff;padding:12px;border-radius:220px 220px 24px 24px;box-shadow:0 25px 60px #7a45803d;animation:float 6s ease-in-out infinite;max-width:100%}
+.hero-photo img{display:block;max-width:100%;max-height:68vh;border-radius:208px 208px 14px 14px}
+section{max-width:1150px;margin:auto;padding:5rem 1.2rem;text-align:center}
+.btn{font:500 1rem Poppins,sans-serif;border:0;border-radius:50px;padding:.9rem 1.8rem;margin:.4rem;min-height:48px;background:var(--rose);color:#fff;cursor:pointer;box-shadow:0 8px 20px #c93f7650;transition:transform .2s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.soft{background:#fff;color:var(--rose)}
+#music{position:fixed;right:12px;bottom:12px;z-index:30;border:0;border-radius:40px;padding:.7rem 1.1rem;background:var(--plum);color:#fff;font:400 .85rem Poppins,sans-serif;cursor:pointer}
+.cake{width:min(300px,90%);margin:5rem auto 2rem;display:flex;flex-direction:column;align-items:center}
+.candles{display:flex;gap:30px}
+.candle{width:12px;height:52px;border:0;position:relative;cursor:pointer;background:repeating-linear-gradient(45deg,#fff 0 6px,var(--rose) 6px 12px)}
+.candle::before{content:"";position:absolute;bottom:100%;left:-4px;width:20px;height:30px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff6a8,#ff9d2e);box-shadow:0 0 25px #ffb340;animation:flicker .5s infinite alternate}
+.candle::after{content:"";position:absolute;inset:-36px -9px 0}
+.candle.out::before{opacity:0;animation:none}
+.tier{height:62px;border-radius:14px 14px 4px 4px;background:radial-gradient(circle at 50% 0,#fff 11px,transparent 12px) 0 0/28px 24px repeat-x,#f59abc}
+.top{width:52%}.mid{width:74%;background-color:#b9a2ec}.base{width:96%}
+.plate{width:110%;height:12px;border-radius:50%;background:#fff;box-shadow:0 8px 18px #7a458040}
+#scrapbook{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:2rem;padding-top:2rem}
+.polaroid{position:relative;width:fit-content;max-width:min(280px,82vw);background:#fff;padding:12px 12px 16px;box-shadow:0 12px 30px #7a458033;rotate:-4deg;transition:.35s}
+.polaroid:nth-child(even){rotate:3deg;margin-top:1.5rem}
+.polaroid::before{content:"";position:absolute;top:-12px;left:35%;width:30%;height:26px;background:#ddd0f7cc;rotate:-3deg}
+.polaroid:hover{rotate:0deg;scale:1.04;z-index:2}
+.polaroid img{display:block;width:auto;max-width:100%;height:auto;max-height:min(360px,60vh)}
+.polaroid figcaption{font:italic 500 1.05rem 'Playfair Display',serif;margin-top:.6rem}
+#gallery{columns:4 220px;column-gap:1rem;margin-top:2rem}
+.tile{display:block;width:100%;break-inside:avoid;margin-bottom:1rem;border:6px solid #fff;border-radius:16px;overflow:hidden;background:#fff;cursor:zoom-in;opacity:0;translate:0 30px;transition:.7s}
+.tile.in{opacity:1;translate:0}
+.tile img{display:block;width:100%;height:auto;transition:transform .5s}
+.tile:hover img{transform:scale(1.06)}
+.missing{display:grid;place-items:center;aspect-ratio:4/5;min-width:200px;padding:1rem;background:linear-gradient(135deg,var(--pink),var(--lav));font-size:.85rem;text-align:center}
+article{max-width:720px;margin:auto;background:#fffdf8;padding:clamp(1.5rem,5vw,3.5rem);border-radius:24px;box-shadow:0 20px 50px #7a458030}
+article div p{margin-top:1rem;text-align:left}
+.sign{font:italic 500 1.3rem 'Playfair Display',serif;text-align:right;margin-top:1.5rem}
+#box{width:180px;height:190px;border:0;background:none;position:relative;margin:2.5rem auto;display:block;cursor:pointer;animation:float 3s ease-in-out infinite}
+#box span{position:absolute;left:0;background:linear-gradient(90deg,transparent 42%,#fff3c9 42% 58%,transparent 58%),var(--rose)}
+.body{bottom:0;width:100%;height:130px;border-radius:0 0 14px 14px}
+.lid{top:22px;width:100%;height:42px;border-radius:8px;filter:brightness(1.15);transition:.7s;z-index:1}
+.lid::after{content:"🎀";position:absolute;bottom:65%;left:0;right:0;font-size:3rem}
+#box.open{animation:none}
+#box.open .lid{transform:translate(70px,-80px) rotate(35deg)}
+#gift-note{font-size:1.15rem}
+#extra{font:italic 500 1.4rem 'Playfair Display',serif;margin-top:1rem}
+.reveal{opacity:0;translate:0 40px;transition:1s}
+.reveal.in{opacity:1;translate:0}
+dialog{width:100%;height:100%;max-width:none;max-height:none;border:0;background:#2a1733f2;padding:3.5rem .5rem}
+dialog[open]{display:flex;align-items:center;justify-content:center}
+dialog img{max-width:100%;max-height:100%;border-radius:10px;animation:zoom .4s}
+dialog button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#fffd;color:var(--plum);font-size:1.5rem;cursor:pointer}
+.close{top:10px;right:10px}.prev{left:10px;bottom:12px}.next{right:10px;bottom:12px}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}
+#sky i{position:absolute;bottom:-60px;font-style:normal;opacity:.7;animation:rise linear infinite}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+@keyframes rise{50%{translate:40px -60vh}100%{translate:-20px -120vh;rotate:20deg}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes flicker{to{scale:.88 1.08;rotate:4deg}}
+@keyframes zoom{from{opacity:0;scale:.9}}
+@media(max-width:760px){header{grid-template-columns:1fr;text-align:center}header p{margin-inline:auto}#gallery{columns:2;column-gap:.6rem}.tile{margin-bottom:.6rem;border-width:4px}section{padding:3.5rem 1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#sky{display:none}html{scroll-behavior:auto}}
